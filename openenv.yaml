@@ -1,0 +1,3 @@
+name: personal-social-memory-agent
+version: "1.0"
+tasks: [fact_extraction, thread_summary]

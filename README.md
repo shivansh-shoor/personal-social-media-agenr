@@ -1,1 +1,1 @@
-# personal-social-media-agenr
+# Personal Social Memory Agent

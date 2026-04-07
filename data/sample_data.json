@@ -1,0 +1,26 @@
+{
+  "posts": [
+    {
+      "username": "alice_gram",
+      "caption": "Sunset at the beach!",
+      "platform": "instagram"
+    }
+  ],
+  "threads": [
+    {
+      "username": "charlie_t",
+      "content": "Just finished reading Dune."
+    }
+  ],
+  "chats": [
+    {
+      "chat_name": "Family Group",
+      "messages": [
+        {
+          "sender": "Mom",
+          "message": "Dinner is at 7 PM on Sunday!"
+        }
+      ]
+    }
+  ]
+}
